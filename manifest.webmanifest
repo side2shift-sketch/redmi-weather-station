@@ -1,0 +1,12 @@
+{
+  "name": "Redmi Weather Station",
+  "short_name": "Weather Clock",
+  "description": "Minimalist desk clock and live weather station",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b10",
+  "theme_color": "#080b10",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
